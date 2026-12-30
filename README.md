@@ -287,6 +287,10 @@ The report command writes HTML and JSON output to `reports/`. Tests use Nock
 for isolated HTTP mocks and local-server integration tests; the consumer
 project does not need a live service for the package's unit tests.
 
+Mocha's `glob` and `minimatch` dependencies are temporarily overridden to
+patched major versions; revisit these overrides when Mocha updates its
+dependency ranges.
+
 GitHub Actions runs tests on Node.js 22 and 24 and retains each run's HTML and
 JSON reports as artifacts for seven days. Pull requests also run the offline
 integration suite from the `main` branch of
