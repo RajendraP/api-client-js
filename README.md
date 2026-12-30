@@ -282,6 +282,12 @@ The report command writes HTML and JSON output to `reports/`. Tests use Nock
 for isolated HTTP mocks and local-server integration tests; the consumer
 project does not need a live service for the package's unit tests.
 
+GitHub Actions runs tests on Node.js 22 and 24 and retains each run's HTML and
+JSON reports as artifacts for seven days. For pull requests from the same
+repository, it creates or updates a comment with results and report links.
+Forked pull requests still run checks and upload reports, but do not receive
+the automated comment. Treat reports as potentially sensitive test artifacts.
+
 ## Further documentation
 
 - [Project intent, architecture, and roadmap](docs/intent.md)

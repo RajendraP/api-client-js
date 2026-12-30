@@ -115,8 +115,8 @@ docs/                project intent and architecture
 .github/workflows/   GitHub Actions checks
 ```
 
-GitHub Actions runs the package tests and checks package contents; it does not
-publish packages or upload reports.
+GitHub Actions runs the package tests, uploads reports, and checks package
+contents; it does not publish packages.
 
 ### Possible future work
 
@@ -134,7 +134,8 @@ future consideration, not commitments or a delivery schedule.
 - [ ] Consider a test-focused profile and clearer timeout, retry, and
   cancellation reporting if consumer suites need them.
 - [x] Provide an optional Mochawesome report command.
-- [ ] Consider CI report artifact publishing and correlation/request IDs.
+- [x] Upload CI reports and summarize same-repository pull request results.
+- [ ] Consider correlation/request IDs.
 - [ ] Publish a public package to [npmjs.com](https://www.npmjs.com/):
   choose an available name, update consumer imports if it changes, and
   review package contents and versioning before the first release.
