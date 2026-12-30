@@ -1,0 +1,30 @@
+{
+  "name": "api-client",
+  "version": "1.0.0",
+  "description": "",
+  "main": "./utils/apiClient.js",
+  "scripts": {
+    "test": "mocha",
+    "test:report": "mocha --reporter mochawesome --reporter-options reportDir=reports,overwrite=true,html=true,json=true"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "ajv": "^8.17.1",
+    "axios": "^1.22.0",
+    "chai": "^6.3.0",
+    "dotenv": "^18.0.10",
+    "jsonpath-plus": "^10.3.0"
+  },
+  "devDependencies": {
+    "mocha": "^12.0.3",
+    "mochawesome": "^8.1.1",
+    "nock": "^14.0.5"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/RajendraP/api-client-js.git"
+  }
+}
