@@ -1,7 +1,7 @@
 ---
 context_id: api-client-intent
 title: API Client Intent
-applies_to: [api-client, planning]
+applies_to: [api-client-js, planning]
 summary: Purpose, requirements, architecture, and possible future work for the API testing client.
 status: draft
 ---
@@ -137,8 +137,11 @@ future consideration, not commitments or a delivery schedule.
 - [x] Upload CI reports and summarize same-repository pull request results.
 - [ ] Consider correlation/request IDs.
 - [ ] Publish a public package to [npmjs.com](https://www.npmjs.com/):
-  choose an available name, update consumer imports if it changes, and
-  review package contents and versioning before the first release.
+  the unscoped `api-client-js` name is already registered. Publishing under
+  that name requires ownership of the existing package; otherwise choose an
+  available name, such as one scoped to the publisher's npm account. Update
+  package metadata and consumer imports if the name changes, and review
+  package contents and versioning before the first release.
 - [ ] Consider a separate GitHub Actions release workflow using
   [npm trusted publishing](https://docs.npmjs.com/trusted-publishers/),
   with human-controlled releases and no long-lived publishing token.
