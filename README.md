@@ -288,7 +288,11 @@ for isolated HTTP mocks and local-server integration tests; the consumer
 project does not need a live service for the package's unit tests.
 
 GitHub Actions runs tests on Node.js 22 and 24 and retains each run's HTML and
-JSON reports as artifacts for seven days. For pull requests from the same
+JSON reports as artifacts for seven days. Pull requests also run the offline
+integration suite from the `main` branch of
+[api-client-js-tests](https://github.com/RajendraP/api-client-js-tests),
+installing a package archive built from the library revision being checked.
+For pull requests from the same
 repository, it creates or updates a comment with results and report links.
 Forked pull requests still run checks and upload reports, but do not receive
 the automated comment. Treat reports as potentially sensitive test artifacts.
