@@ -116,7 +116,8 @@ docs/                project intent and architecture
 ```
 
 GitHub Actions runs the package tests, uploads reports, and checks package
-contents; it does not publish packages.
+contents. On pull requests it also runs the external consumer integration
+suite against the checked-out library package; it does not publish packages.
 
 ### Possible future work
 
