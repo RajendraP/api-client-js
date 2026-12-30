@@ -1,5 +1,5 @@
 {
-  "name": "api-client",
+  "name": "api-client-js",
   "version": "1.0.0",
   "description": "",
   "main": "./utils/apiClient.js",

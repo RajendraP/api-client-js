@@ -1,7 +1,12 @@
-# api-client
+# api-client-js
 
 A small Axios-based HTTP client and set of reusable helpers for API test
 suites. The package uses ES modules and returns Axios responses.
+
+**npm publishing:** The unscoped name `api-client-js` is already registered
+on npm. Publishing under that name requires ownership of the existing package.
+Otherwise, choose an available name, such as a package scoped to your npm
+account, and update the package metadata and imports before publishing.
 
 ## Features
 
@@ -27,7 +32,7 @@ Then install the archive in a consuming project, using its path and the
 filename printed by `npm pack`:
 
 ```bash
-npm install /path/to/api-client-1.0.0.tgz
+npm install /path/to/api-client-js-1.0.0.tgz
 ```
 
 Rebuild and reinstall the archive after changing the library.
@@ -35,7 +40,7 @@ Rebuild and reinstall the archive after changing the library.
 ## Quick start
 
 ```js
-import { apiClient } from 'api-client';
+import { apiClient } from 'api-client-js';
 
 const api = apiClient({
     baseURL: 'https://api.example.com',
@@ -169,7 +174,7 @@ assertion failures, or reports; avoid printing those without separate sanitizing
 JSONPath values, and JSON Schema:
 
 ```js
-import { assertResponse } from 'api-client';
+import { assertResponse } from 'api-client-js';
 
 assertResponse(response, {
     status: 200,
@@ -207,7 +212,7 @@ These helpers do not load `.env` files:
 
 ```js
 import 'dotenv/config';
-import { apiClient, loadApiConfig } from 'api-client';
+import { apiClient, loadApiConfig } from 'api-client-js';
 
 const config = loadApiConfig({
     baseUrlKey: 'STAGING_API_BASE_URL',
